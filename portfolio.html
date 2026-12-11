@@ -4,12 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>胡 慧 明 (Hu Hui Ming) — Web Developer</title>
-  <meta name="description" content="Hu Hui Ming — Web developer building full-stack and front-end products with Laravel, PHP, React and MySQL.">
+  <title>胡 慧 明 (Hu Hui Ming) — Full-Stack Developer</title>
+  <meta name="description" content="Hu Hui Ming — self-taught full-stack developer in New Taipei building web products end to end with Laravel, React, Node.js and MySQL. ITPEC FE certified, open to junior full-stack roles in Taipei/New Taipei or remote.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link rel="stylesheet" href="./style.css">
 
@@ -57,16 +57,20 @@
     <!-- HOME -->
     <section id="home" class="section hero">
       <div class="hero-inner">
-        <p class="eyebrow reveal" data-i18n="hero_eyebrow">Web developer · New Taipei City, Taiwan</p>
+        <p class="eyebrow reveal" data-i18n="hero_eyebrow">New Taipei City, Taiwan · Open to junior full-stack roles</p>
+        <p class="hero-name reveal" data-i18n="hero_name">胡 慧 明 (Hu Hui Ming)</p>
         <h1 class="hero-title reveal" data-i18n="hero_title">
           I build reliable<br> web products,<br><em>end to end.</em>
         </h1>
+        <p class="hero-stack reveal">Laravel · React · Node.js · MySQL</p>
         <p class="hero-sub reveal" data-i18n="hero_sub">
-          As a self-taught full-stack engineer, I specialize in building web products from scratch. Over the past few years, I’ve independently owned the entire lifecycle of my projects—handling everything from database design to smooth frontend experiences. I don't just write code; I figure out how to make things work. Though I’m looking for my first formal industry role, my hands-on portfolio proves my dedication and technical foundation. I'm incredibly eager to step into a professional dev team, absorb knowledge, and contribute from day one.
+          Self-taught full-stack developer who has independently designed, built, and deployed web projects from database schema to user interface. ITPEC FE certified, now looking for a first formal engineering role in Taipei/New Taipei or remote.
         </p>
+        <p class="availability reveal"><span class="availability-dot" aria-hidden="true"></span><span data-i18n="hero_availability">Open to junior full-stack roles — Taipei / New Taipei or remote</span></p>
         <div class="hero-actions reveal">
-          <a href="#work" class="btn btn-primary" data-i18n="btn_view_work">View the work</a>
-          <a href="#contact" class="btn btn-ghost" data-i18n="btn_get_touch">Get in touch</a>
+          <a href="#work" class="btn btn-primary" data-i18n="btn_view_work">View projects</a>
+          <a href="./resume.html" class="btn btn-ghost" data-i18n="btn_resume">View résumé</a>
+          <a href="https://github.com/yatogami-noragami" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
         </div>
       </div>
 
@@ -93,8 +97,12 @@
               <dd data-i18n="fact_name_val">胡 慧 明 (Hu Hui Ming)</dd>
             </div>
             <div class="fact-row">
-              <dt data-i18n="fact_age">Age</dt>
-              <dd>23</dd>
+              <dt data-i18n="fact_location">Location</dt>
+              <dd data-i18n="fact_location_val">New Taipei City, Taiwan</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="fact_focus">Focus</dt>
+              <dd data-i18n="fact_focus_val">Junior full-stack roles</dd>
             </div>
             <div class="fact-row">
               <dt data-i18n="fact_occupation">Occupation</dt>
@@ -117,7 +125,7 @@
             <span class="stamp" data-i18n="stamp_chinese">CHINESE<br><em>basic</em></span>
           </div>
 
-          <a href="https://drive.google.com/file/d/11KolAAtWZmdYq6bwfUdw-abq8v-5Hbfj/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-dark resume-btn" data-i18n="btn_resume">
+          <a href="./resume.html" class="btn btn-dark resume-btn" data-i18n="btn_resume">
             Download résumé
           </a>
         </div>
@@ -144,6 +152,7 @@
               <span class="stack-chip"><i class="devicon-bootstrap-plain colored"></i>Bootstrap</span>
               <span class="stack-chip"><i class="devicon-jquery-plain colored"></i>jQuery</span>
               <span class="stack-chip"><i class="devicon-nodejs-plain colored"></i>Node.js</span>
+              <span class="stack-chip"><i class="devicon-vuejs-plain colored"></i>Vue.js <em data-i18n="vue_basic">(basic)</em></span>
             </div>
           </div>
 
@@ -180,36 +189,137 @@
         <h2 class="section-title" data-i18n="work_title">Selected projects</h2>
       </div>
 
+      <p class="work-sub reveal" data-i18n="work_sub">Flagship full-stack work first, then front-end sites and small React/Vue apps. Code is on GitHub; no public demo accounts.</p>
+
       <div class="work-group reveal">
         <div class="work-group-head">
-          <h3 data-i18n="work_group_laravel">Laravel full-stack sites</h3>
-          <p class="credentials" data-i18n="work_credentials">Test with — <code>user@gmail.com</code> / <code>admin@gmail.com</code>, password <code>user123</code> / <code>admin123</code></p>
+          <h3 data-i18n="work_group_flagship">Flagship — Laravel full-stack</h3>
+        </div>
+
+        <div class="project-stack">
+        <article class="flagship-card laravel-card">
+          <div class="flagship-body">
+            <h4 data-i18n="anime_title">Laravel Anime Site</h4>
+            <p class="project-desc" data-i18n="anime_desc">A Laravel anime site with a public client side for browsing and interacting with anime, plus its own admin side for managing content and user requests.</p>
+            <ul class="feature-list" data-i18n="anime_features">
+              <li>Client side: homepage, search by genre, anime list and details</li>
+              <li>Comments, recommendations, and bookmarks</li>
+              <li>Admin side: dashboard, add new anime, and users' requests</li>
+            </ul>
+            <p class="project-learned" data-i18n="anime_learned">What this project taught me: how a client site, an admin side, and a database have to be designed as one system — every feature needs a data model, an admin workflow, and a user-facing page that agree with each other.</p>
+            <div class="stack" aria-label="Laravel, PHP, MySQL, Bootstrap, JavaScript">
+              <i class="devicon-laravel-original colored"></i><i class="devicon-php-plain colored"></i>
+              <i class="devicon-mysql-original colored"></i><i class="devicon-bootstrap-plain colored"></i>
+              <i class="devicon-javascript-plain colored"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://yokouso.cv/" target="_blank" rel="noopener" data-i18n="link_visit_site">Visit site ↗</a>
+              <a href="https://github.com/yatogami-noragami/larevel_animesite" target="_blank" rel="noopener" data-i18n="link_code">View code ↗</a>
+              <a href="https://github.com/yatogami-noragami/larevel_animesite#readme" target="_blank" rel="noopener" data-i18n="link_all_screenshots">All screenshots ↗</a>
+            </div>
+          </div>
+          <div class="shot-groups">
+            <div class="shot-group">
+              <h5 data-i18n="side_client">Client side</h5>
+              <div class="shot-grid">
+                <figure><img src="https://github.com/yatogami-noragami/larevel_animesite/blob/main/public/image/readme5.png?raw=true" alt="Anime site homepage screenshot" loading="lazy"><figcaption data-i18n="shot_homepage">Homepage</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/larevel_animesite/blob/main/public/image/readme6.png?raw=true" alt="Anime site search by genre screenshot" loading="lazy"><figcaption data-i18n="shot_genre">Search by genre</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/larevel_animesite/blob/main/public/image/readme8.png?raw=true" alt="Anime details page screenshot" loading="lazy"><figcaption data-i18n="shot_details">Anime details</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/larevel_animesite/blob/main/public/image/readme11.png?raw=true" alt="Anime site bookmarks screenshot" loading="lazy"><figcaption data-i18n="shot_bookmarks">Bookmarks</figcaption></figure>
+              </div>
+            </div>
+            <div class="shot-group">
+              <h5 data-i18n="side_admin">Admin side</h5>
+              <div class="shot-grid">
+                <figure><img src="https://github.com/yatogami-noragami/larevel_animesite/blob/main/public/image/readme2.png?raw=true" alt="Anime site admin dashboard screenshot" loading="lazy"><figcaption data-i18n="shot_dashboard">Admin dashboard</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/larevel_animesite/blob/main/public/image/readme3.png?raw=true" alt="Add new anime screenshot" loading="lazy"><figcaption data-i18n="shot_add_anime">Add new anime</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/larevel_animesite/blob/main/public/image/readme4.png?raw=true" alt="Users requests screenshot" loading="lazy"><figcaption data-i18n="shot_requests">Users' requests</figcaption></figure>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="flagship-card laravel-card">
+          <div class="flagship-body">
+            <h4 data-i18n="panel_title">Laravel Admin Panel</h4>
+            <p class="project-desc" data-i18n="panel_desc">A separate Laravel admin panel project for managing items and categories, with login, a panel menu, and full add, edit, and delete workflows.</p>
+            <ul class="feature-list" data-i18n="panel_features">
+              <li>Items management: list, add, edit, and delete items</li>
+              <li>Categories management: list and add categories</li>
+              <li>Login page and panel menu for navigating the admin area</li>
+            </ul>
+            <p class="project-learned" data-i18n="panel_learned">What this project taught me: how to structure everyday admin workflows — clear item and category management screens that make routine content work fast and hard to get wrong.</p>
+            <div class="stack" aria-label="Laravel, PHP, MySQL, Bootstrap, JavaScript">
+              <i class="devicon-laravel-original colored"></i><i class="devicon-php-plain colored"></i>
+              <i class="devicon-mysql-original colored"></i><i class="devicon-bootstrap-plain colored"></i>
+              <i class="devicon-javascript-plain colored"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://adminpanel1.yokouso.cv/" target="_blank" rel="noopener" data-i18n="link_visit_site">Visit site ↗</a>
+              <a href="https://github.com/yatogami-noragami/laravel_adminpanel" target="_blank" rel="noopener" data-i18n="link_code">View code ↗</a>
+              <a href="https://github.com/yatogami-noragami/laravel_adminpanel#readme" target="_blank" rel="noopener" data-i18n="link_all_screenshots">All screenshots ↗</a>
+            </div>
+          </div>
+          <div class="shot-groups">
+            <div class="shot-group">
+              <h5 data-i18n="side_items">Admin panel — items</h5>
+              <div class="shot-grid">
+                <figure><img src="https://github.com/yatogami-noragami/laravel_adminpanel/blob/main/public/image/2.png?raw=true" alt="Admin panel items screenshot" loading="lazy"><figcaption data-i18n="shot_items">Items</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/laravel_adminpanel/blob/main/public/image/3.png?raw=true" alt="Admin panel add item screenshot" loading="lazy"><figcaption data-i18n="shot_add_item">Add item</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/laravel_adminpanel/blob/main/public/image/6.png?raw=true" alt="Admin panel menu screenshot" loading="lazy"><figcaption data-i18n="shot_panel_menu">Panel menu</figcaption></figure>
+              </div>
+            </div>
+            <div class="shot-group">
+              <h5 data-i18n="side_categories">Admin panel — categories</h5>
+              <div class="shot-grid">
+                <figure><img src="https://github.com/yatogami-noragami/laravel_adminpanel/blob/main/public/image/7.png?raw=true" alt="Admin panel categories screenshot" loading="lazy"><figcaption data-i18n="shot_categories">Categories</figcaption></figure>
+                <figure><img src="https://github.com/yatogami-noragami/laravel_adminpanel/blob/main/public/image/8.png?raw=true" alt="Admin panel add category screenshot" loading="lazy"><figcaption data-i18n="shot_add_category">Add category</figcaption></figure>
+              </div>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="work-group reveal">
+        <div class="work-group-head">
+          <h3 data-i18n="work_group_static">Front-end sites</h3>
         </div>
 
         <div class="project-grid">
-          <a class="project-card" href="https://yokouso.cv" target="_blank" rel="noopener">
-            <div class="project-thumb"><img src="./image/larastream.png" alt="Online streaming site screenshot"></div>
+          <a class="project-card" href="https://yatogami-noragami.github.io/moviestreamingsite/mss.html" target="_blank" rel="noopener">
+            <div class="project-thumb"><img src="./image/mss.png" alt="Movie streaming site screenshot"></div>
             <div class="project-meta">
-              <h4>Online Streaming Site</h4>
-              <div class="stack">
-                <i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i>
-                <i class="devicon-bootstrap-plain colored"></i><i class="devicon-php-plain colored"></i>
-                <i class="devicon-laravel-original colored"></i><i class="devicon-javascript-plain colored"></i>
-                <i class="devicon-mysql-original colored"></i>
-              </div>
+              <h4 data-i18n="proj_mss_title">Movie Streaming Site</h4>
+              <p class="project-desc" data-i18n="proj_mss_desc">Content-led streaming UI with trending rows, trailers, and detail pages — where my interest in media products started.</p>
+              <div class="stack"><i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i><i class="devicon-bootstrap-plain colored"></i><i class="devicon-javascript-plain colored"></i></div>
             </div>
           </a>
 
-          <a class="project-card" href="https://adminpanel1.yokouso.cv" target="_blank" rel="noopener">
-            <div class="project-thumb"><img src="./image/larapanel.png" alt="Admin panel screenshot"></div>
+          <a class="project-card" href="https://yatogami-noragami.github.io/mycinemasite/mcs.html" target="_blank" rel="noopener">
+            <div class="project-thumb"><img src="./image/mcs.png" alt="Cinema site screenshot"></div>
             <div class="project-meta">
-              <h4>Admin Panel</h4>
-              <div class="stack">
-                <i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i>
-                <i class="devicon-bootstrap-plain colored"></i><i class="devicon-php-plain colored"></i>
-                <i class="devicon-laravel-original colored"></i><i class="devicon-javascript-plain colored"></i>
-                <i class="devicon-mysql-original colored"></i>
-              </div>
+              <h4 data-i18n="proj_mcs_title">My Cinema Site</h4>
+              <p class="project-desc" data-i18n="proj_mcs_desc">Visual cinema front end exploring layout, imagery, ratings, and browsing flow for films.</p>
+              <div class="stack"><i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i><i class="devicon-bootstrap-plain colored"></i><i class="devicon-javascript-plain colored"></i></div>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://yatogami-noragami.github.io/ecommercesite/ecs.html" target="_blank" rel="noopener">
+            <div class="project-thumb"><img src="./image/ecs.png" alt="E-commerce site screenshot"></div>
+            <div class="project-meta">
+              <h4 data-i18n="proj_ecs_title">E-Commerce Site</h4>
+              <p class="project-desc" data-i18n="proj_ecs_desc">Storefront layout with product sections, top sellers, new arrivals, and checkout flow UI.</p>
+              <div class="stack"><i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i><i class="devicon-bootstrap-plain colored"></i><i class="devicon-javascript-plain colored"></i></div>
+            </div>
+          </a>
+
+          <a class="project-card" href="https://yatogami-noragami.github.io/react_simple_ecommerce" target="_blank" rel="noopener">
+            <div class="project-thumb"><img src="./image/rsecs.png" alt="React e-commerce site screenshot"></div>
+            <div class="project-meta">
+              <h4 data-i18n="proj_rsecs_title">React Simple E-Commerce</h4>
+              <p class="project-desc" data-i18n="proj_rsecs_desc">Component-based React storefront for product browsing and a simple shopping flow.</p>
+              <div class="stack"><i class="devicon-react-original colored"></i><i class="devicon-javascript-plain colored"></i><i class="devicon-bootstrap-plain colored"></i><i class="devicon-css3-plain colored"></i></div>
             </div>
           </a>
         </div>
@@ -217,52 +327,43 @@
 
       <div class="work-group reveal">
         <div class="work-group-head">
-          <h3 data-i18n="work_group_static">Static &amp; front-end sites</h3>
+          <h3 data-i18n="work_group_apps">Small React / Vue apps</h3>
         </div>
 
         <div class="project-grid">
-          <a class="project-card" href="https://yatogami-noragami.github.io/moviestreamingsite/mss.html" target="_blank" rel="noopener">
-            <div class="project-thumb"><img src="./image/mss.png" alt="Movie streaming site screenshot"></div>
+          <a class="project-card" href="https://yatogami-noragami.github.io/react-todo-app/" target="_blank" rel="noopener">
+            <div class="project-thumb app-thumb app-thumb-todo" aria-hidden="true">✓</div>
             <div class="project-meta">
-              <h4>Movie Streaming Site</h4>
-              <div class="stack">
-                <i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i>
-                <i class="devicon-bootstrap-plain colored"></i><i class="devicon-javascript-plain colored"></i>
-              </div>
+              <h4 data-i18n="proj_todo_title">React Todo App</h4>
+              <p class="project-desc" data-i18n="proj_todo_desc">Task list app practising React state, list rendering, and add/complete interactions.</p>
+              <div class="stack"><i class="devicon-react-original colored"></i><i class="devicon-javascript-plain colored"></i></div>
             </div>
           </a>
 
-          <a class="project-card" href="https://yatogami-noragami.github.io/mycinemasite/mcs.html" target="_blank" rel="noopener">
-            <div class="project-thumb"><img src="./image/mcs.png" alt="Cinema site screenshot"></div>
+          <a class="project-card" href="https://yatogami-noragami.github.io/react-tictactoe/" target="_blank" rel="noopener">
+            <div class="project-thumb app-thumb app-thumb-game" aria-hidden="true">✕ ○</div>
             <div class="project-meta">
-              <h4>My Cinema Site</h4>
-              <div class="stack">
-                <i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i>
-                <i class="devicon-bootstrap-plain colored"></i><i class="devicon-javascript-plain colored"></i>
-              </div>
+              <h4 data-i18n="proj_ttt_title">React Tic-Tac-Toe</h4>
+              <p class="project-desc" data-i18n="proj_ttt_desc">Playable game built with React components, turn state, and win detection.</p>
+              <div class="stack"><i class="devicon-react-original colored"></i><i class="devicon-javascript-plain colored"></i></div>
             </div>
           </a>
 
-          <a class="project-card" href="https://yatogami-noragami.github.io/ecommercesite/ecs.html" target="_blank" rel="noopener">
-            <div class="project-thumb"><img src="./image/ecs.png" alt="E-commerce site screenshot"></div>
+          <a class="project-card" href="https://yatogami-noragami.github.io/Reactjs_calculator" target="_blank" rel="noopener">
+            <div class="project-thumb app-thumb app-thumb-calc" aria-hidden="true">÷ ×</div>
             <div class="project-meta">
-              <h4>E-Commerce Site</h4>
-              <div class="stack">
-                <i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i>
-                <i class="devicon-bootstrap-plain colored"></i><i class="devicon-javascript-plain colored"></i>
-              </div>
+              <h4 data-i18n="proj_rcalc_title">React Calculator</h4>
+              <p class="project-desc" data-i18n="proj_rcalc_desc">Calculator UI with operation handling and result history in React.</p>
+              <div class="stack"><i class="devicon-react-original colored"></i><i class="devicon-javascript-plain colored"></i></div>
             </div>
           </a>
 
-          <a class="project-card" href="https://yatogami-noragami.github.io/react_simple_ecommerce/" target="_blank" rel="noopener">
-            <div class="project-thumb"><img src="./image/rsecs.png" alt="React e-commerce site screenshot"></div>
+          <a class="project-card" href="https://yatogami-noragami.github.io/Vuejs_calculator/Vuejs.html" target="_blank" rel="noopener">
+            <div class="project-thumb app-thumb app-thumb-vue" aria-hidden="true">V</div>
             <div class="project-meta">
-              <h4>React Simple E-Commerce</h4>
-              <div class="stack">
-                <i class="devicon-html5-plain colored"></i><i class="devicon-css3-plain colored"></i>
-                <i class="devicon-bootstrap-plain colored"></i><i class="devicon-react-original colored"></i>
-                <i class="devicon-javascript-plain colored"></i>
-              </div>
+              <h4 data-i18n="proj_vcalc_title">Vue.js Calculator</h4>
+              <p class="project-desc" data-i18n="proj_vcalc_desc">The same calculator idea rebuilt in Vue.js to compare reactivity and templating with React.</p>
+              <div class="stack"><i class="devicon-vuejs-plain colored"></i><i class="devicon-javascript-plain colored"></i></div>
             </div>
           </a>
         </div>
@@ -285,8 +386,12 @@
 
       <div class="contact-card reveal">
         <div class="contact-row">
-          <span class="contact-label" data-i18n="contact_phone">Phone</span>
-          <a href="tel:+886979396418">+886 979 396 418</a>
+          <span class="contact-label" data-i18n="fact_location">Location</span>
+          <span class="contact-value" data-i18n="contact_location_val">New Taipei City, Taiwan — Taipei / New Taipei or remote</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/yatogami-noragami" target="_blank" rel="noopener">github.com/yatogami-noragami</a>
         </div>
         <div class="contact-row">
           <span class="contact-label" data-i18n="contact_email">Email</span>

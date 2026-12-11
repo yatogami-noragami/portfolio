@@ -1,23 +1,23 @@
 /* ============ Design tokens ============ */
 :root {
-  --bg: #FDF6E2;
+  --bg: #F1EDE3;
   /* Warm Yellow Paper (Classic rich book-page/stationery base) */
-  --bg-elevated: #FFFDF6;
+  --bg-elevated: #FCF8EE;
   /* Bleached Parchment (A slightly lighter, clean paper tone for cards to pop naturally) */
-  --ink: #2C2519;
+  --ink: #22303C;
   /* Walnut Ink (A deep, dark espresso-brown that reads better than black on yellow paper) */
-  --ink-soft: #6B5E4C;
+  --ink-soft: #4E5D6B;
   /* Faded Sepia (Beautiful for descriptions, captions, and subheadings) */
-  --line: rgba(44, 37, 25, 0.12);
+  --line: rgba(64, 92, 84, 0.20);
   /* Subtle Ink Line (Ties the borders perfectly into the paper layout) */
-  --accent: #C27D38;
+  --accent: #0F766E;
 
-  --accent-strong: #9E5E22;
+  --accent-strong: #115E59;
 
-  --accent-tint: rgba(194, 125, 56, 0.10);
+  --accent-tint: rgba(45, 212, 191, 0.14);
 
 
-  --font-display: 'Fraunces', serif;
+  --font-display: 'Inter', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', monospace;
 
@@ -26,21 +26,21 @@
 }
 
 html.dark {
-  --bg: #07120D;
+  --bg: #0B1020;
   /* Deep Sorcery (An ultra-dark, near-black emerald shadow) */
-  --bg-elevated: #0F241A;
+  --bg-elevated: #121A30;
   /* Mischief Green (Loki's signature deep, rich hunter emerald for cards) */
-  --ink: #E6F0EA;
+  --ink: #EEF2FF;
   /* Frost Giant Silver (A clean, crisp ice-white for great legibility) */
-  --ink-soft: #7FA390;
+  --ink-soft: #A7B0C8;
   /* Muted Sage (A soft, desaturated green for secondary text) */
-  --line: rgba(76, 200, 149, 0.15);
+  --line: rgba(148, 163, 255, 0.18);
   /* Magic Strand (A subtle glowing green border line) */
-  --accent: #D4A33D;
+  --accent: #2DD4BF;
   /* Horned Helmet Gold (The iconic Asgardian metallic gold for buttons and links) */
-  --accent-strong: #EBC064;
+  --accent-strong: #5EEAD4;
   /* Glorious Highlight (A bright, polished gold for hovers) */
-  --accent-tint: rgba(15, 180, 100, 0.15);
+  --accent-tint: rgba(129, 140, 248, 0.18);
   /* Trickster Glow (A distinct emerald green background tint for tech chips) */
 }
 
@@ -913,3 +913,72 @@ html.dark .toggle-thumb {
     display: flex;
   }
 }
+/* ============ Modern portfolio additions ============ */
+.hero-name{font-family:var(--font-mono);font-size:.95rem;letter-spacing:.04em;color:var(--ink-soft);margin:0 0 .6rem}
+.hero-stack{font-weight:700;font-size:1.12rem;color:var(--ink);margin:0 0 1rem}
+.hero-sub{max-width:56ch}
+.availability{display:inline-flex;align-items:center;gap:.55rem;font-size:.88rem;font-weight:600;color:var(--ink);border:1px solid var(--line);background:var(--bg-elevated);border-radius:999px;padding:.45rem .9rem;margin:0 0 2rem}
+.availability-dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18);flex:none}
+.work-sub{color:var(--ink-soft);max-width:68ch;margin:-1.6rem 0 3rem}
+.flagship-card{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg-elevated);box-shadow:0 20px 44px rgba(15,23,42,.10)}
+.flagship-shots{display:grid;grid-template-rows:1fr 1fr;gap:2px;background:var(--line)}
+.flagship-shots figure{margin:0;position:relative;min-height:180px}
+.flagship-shots img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.flagship-shots figcaption{position:absolute;left:12px;bottom:12px;background:rgba(8,17,31,.82);color:#fff;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .6rem;border-radius:999px}
+.flagship-body{padding:2rem}
+.flagship-body h4{font-family:var(--font-display);font-size:1.55rem;line-height:1.2;margin:0 0 .8rem}
+.project-desc{color:var(--ink-soft);font-size:.94rem;margin:.35rem 0 .8rem}
+.feature-list{color:var(--ink-soft);padding-left:1.15rem;margin:0 0 1rem}
+.feature-list li{margin:.35rem 0}
+.project-learned{border-left:3px solid var(--accent);background:var(--accent-tint);border-radius:0 10px 10px 0;padding:.8rem 1rem;color:var(--ink);font-size:.93rem}
+.project-links{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.2rem;font-weight:700}
+.project-links a{color:var(--accent)}
+.project-links a:hover{color:var(--accent-strong);text-decoration:underline}
+.app-thumb{display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:2.6rem;color:#08111f;background:linear-gradient(135deg,#2dd4bf,#818cf8)}
+.app-thumb-todo{background:linear-gradient(135deg,#2dd4bf,#38bdf8)}
+.app-thumb-game{background:linear-gradient(135deg,#a78bfa,#f472b6)}
+.app-thumb-calc{background:linear-gradient(135deg,#fbbf24,#f472b6)}
+.app-thumb-vue{background:linear-gradient(135deg,#34d399,#2dd4bf)}
+.contact-value{font-family:var(--font-display);font-size:1.05rem}
+.stack-chip em{font-style:normal;color:var(--ink-soft);font-size:.78rem}
+@media (max-width:991px){
+  .flagship-card{grid-template-columns:1fr}
+  .flagship-shots{grid-template-rows:none;grid-template-columns:1fr 1fr}
+  .flagship-shots figure{min-height:150px}
+  .availability{justify-content:center}
+}
+@media (max-width:560px){
+  .flagship-shots{grid-template-columns:1fr}
+  .flagship-body{padding:1.4rem}
+}
+
+/* ============ Soft light mode + split Laravel projects ============ */
+html:not(.dark) body{
+  background:
+    radial-gradient(900px 520px at 88% -6%, rgba(167,243,208,.55), transparent 62%),
+    radial-gradient(820px 520px at -12% 18%, rgba(221,214,254,.60), transparent 58%),
+    radial-gradient(700px 460px at 55% 110%, rgba(254,215,170,.45), transparent 60%),
+    linear-gradient(180deg,#F4EFE3 0%,#EFF3EA 48%,#F3EEE6 100%);
+  background-attachment:fixed;
+}
+html:not(.dark) .project-card,
+html:not(.dark) .certificate-card,
+html:not(.dark) .contact-card,
+html:not(.dark) .flagship-card,
+html:not(.dark) .stack-chip,
+html:not(.dark) .availability{
+  background:linear-gradient(180deg,rgba(255,252,242,.96),rgba(246,241,228,.96));
+  box-shadow:0 14px 34px rgba(84,96,72,.10);
+}
+html:not(.dark) .site-header{background:rgba(244,239,227,.84)}
+html:not(.dark) .main-nav{background:rgba(244,239,227,.97)}
+.project-stack{display:grid;gap:1.8rem}
+.laravel-card{display:block}
+.laravel-card .flagship-body{padding:2rem 2rem 1.2rem}
+.shot-groups{display:grid;gap:1.4rem;padding:0 2rem 2rem}
+.shot-group h5{font-family:var(--font-mono);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 .7rem}
+.shot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.9rem}
+.shot-grid figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg-elevated)}
+.shot-grid img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.shot-grid figcaption{font-size:.82rem;font-weight:600;color:var(--ink-soft);padding:.55rem .75rem}
+@media (max-width:560px){.laravel-card .flagship-body{padding:1.4rem 1.4rem 1rem}.shot-groups{padding:0 1.4rem 1.4rem}}

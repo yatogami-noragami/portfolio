@@ -162,8 +162,8 @@ function applyLang(lang) {
     langCurrentBtn.innerHTML = `${selectedLang.toUpperCase()} <span class="chevron">▾</span>`;
   }
 
-  // Save state
-  localStorage.setItem('preferredLang', selectedLang);
+  // Save state (guarded: storage may be unavailable in sandboxed previews)
+  try { localStorage.setItem('preferredLang', selectedLang); } catch (e) { /* ignore */ }
 
   // Update URL parameters dynamically
   const url = new URL(window.location);
@@ -175,7 +175,8 @@ function applyLang(lang) {
 function initLanguage() {
   const urlParams = new URLSearchParams(window.location.search);
   const urlLang = urlParams.get('lang');
-  const storedLang = localStorage.getItem('preferredLang');
+  let storedLang = null;
+  try { storedLang = localStorage.getItem('preferredLang'); } catch (e) { storedLang = null; }
 
   let browserLang = navigator.language || navigator.userLanguage;
   browserLang = browserLang.toLowerCase().startsWith('zh') ? 'tw' :
